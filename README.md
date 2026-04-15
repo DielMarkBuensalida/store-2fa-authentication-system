@@ -4,7 +4,7 @@ This is a PHP-based inventory management system for a sari-sari store with OTP l
 
 ## Project Structure
 
-- `tanginamers2/` - Main PHP application files
+- `multifactorstoreauth/` - Main PHP application files
 - `mysql/` - MySQL database server installation
 - `php/` - PHP installation (download required)
 - `db/` - Database schema and initial data
